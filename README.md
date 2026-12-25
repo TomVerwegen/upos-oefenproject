@@ -13,5 +13,5 @@ Dit project volgt [UPOS](https://github.com/TomVerwegen/upos), versie 1.0. De re
 ## Links
 
 - Live-versie: nog niet live
-- Vercel-project: nog niet gekoppeld
+- Vercel-project: upos-oefenproject (team TomV)
 - Supabase-project: niet van toepassing

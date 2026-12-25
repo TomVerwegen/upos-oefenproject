@@ -1,7 +1,7 @@
 # PROJECT_STATUS — upos-oefenproject
 
 > Waar staan we nu? Claude werkt dit bij na elke belangrijke werksessie.
-> Laatst bijgewerkt: 2026-12-20 door Claude
+> Laatst bijgewerkt: 2026-12-25 door Claude
 
 ## Nu
 
@@ -14,7 +14,7 @@
 ## Wacht op Tom
 
 - [ ] Pull request T001 bekijken.
-- [ ] Project koppelen aan Vercel (stappenplan VERCEL_GUIDE.md §4 in de UPOS-repo).
+- [x] Project gekoppeld aan Vercel (2026-12-25).
 
 ## Taken
 
