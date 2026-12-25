@@ -1,19 +1,19 @@
 # PROJECT_STATUS — upos-oefenproject
 
 > Waar staan we nu? Claude werkt dit bij na elke belangrijke werksessie.
-> Laatst bijgewerkt: 2026-12-25 door Claude (na T001)
+> Laatst bijgewerkt: 2026-12-25 door Claude (na T003)
 
 ## Nu
 
 | | |
 |---|---|
-| **Fase** | 4 Bouwen |
-| **Bezig met** | T002 — wijziging testen: pagina naar "Versie 2" |
+| **Fase** | 5 Testen — afronding |
+| **Bezig met** | T004 — slot op `main` en gedrag na terugdraaien testen |
 | **Algemene stand** | Op schema |
 
 ## Wacht op Tom
 
-- [ ] Pull request T002 bekijken: staat er "Versie 2" met een groen label op de preview?
+- [ ] Pull request T004 bekijken en mergen; daarna kijken of de live-site op "Versie 1" blijft.
 - [x] Project gekoppeld aan Vercel (2026-12-25).
 
 ## Taken
@@ -21,9 +21,9 @@
 | Nr | Taak | Status |
 |---|---|---|
 | T001 | Projectstart: pagina "Versie 1", UPOS-documenten, controles | RELEASED (2026-12-25, PR #1) |
-| T002 | Wijziging testen: pagina naar "Versie 2", via preview en merge live | READY FOR REVIEW |
-| T003 | Terugdraaien testen: live-versie terug naar "Versie 1" in Vercel | GEPLAND |
-| T004 | Slot op `main` testen | GEPLAND |
+| T002 | Wijziging testen: pagina naar "Versie 2", via preview en merge live | RELEASED (2026-12-25, PR #2) |
+| T003 | Terugdraaien testen: live-versie terug naar "Versie 1" in Vercel | Geslaagd (2026-12-25): live toont weer "Versie 1" |
+| T004 | Slot op `main` testen | READY FOR REVIEW — directe upload naar `main` geweigerd door GitHub (geslaagd) |
 
 ## Goedkeuringen
 
@@ -31,6 +31,8 @@
 |---|---|---|
 | 2026-12-11 | Oefenproject aanmaken om UPOS te testen (fase F) | Chat |
 | 2026-12-25 | T001 inhoudelijk akkoord ("staat goed") na bekijken preview | Chat; daarna door Tom gemerged (PR #1) |
+| 2026-12-25 | T002 inhoudelijk akkoord na bekijken preview | Chat; daarna door Tom gemerged (PR #2) |
+| 2026-12-25 | T003 terugdraaien, uitgevoerd door Tom in Vercel | Chat |
 
 ## Problemen en blokkades
 
@@ -44,4 +46,4 @@
 
 ## Volgende stap
 
-Na merge van T002: T003 (terugdraaien testen), daarna T004 (slot op `main`).
+Na merge van T004: controleren of Vercel na de terugdraai niets automatisch live zet; daarna live-zettingen weer aanzetten en fase F afronden.
