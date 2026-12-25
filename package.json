@@ -1,0 +1,11 @@
+{
+  "name": "upos-oefenproject",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Oefenproject om UPOS te testen",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  }
+}
