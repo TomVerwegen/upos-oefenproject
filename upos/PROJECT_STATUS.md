@@ -24,6 +24,7 @@
 | T002 | Wijziging testen: pagina naar "Versie 2", via preview en merge live | RELEASED (2026-12-25, PR #2) |
 | T003 | Terugdraaien testen: live-versie terug naar "Versie 1" in Vercel | Geslaagd (2026-12-25): live toont weer "Versie 1" |
 | T004 | Slot op `main` testen | READY FOR REVIEW — directe upload naar `main` geweigerd door GitHub (geslaagd) |
+| T005 | Testen of Claude Code in VS Code een pull request kan openen en een versielabel kan zetten | READY FOR REVIEW — pull request openen (PR #4) en versielabel zetten: beide geslaagd (2026-12-28) |
 
 ## Goedkeuringen
 
